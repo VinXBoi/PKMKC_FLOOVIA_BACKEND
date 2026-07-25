@@ -1,0 +1,27 @@
+{
+  "emulators": {
+    "dataconnect": {
+      "dataDir": "dataconnect/.dataconnect/pgliteData"
+    }
+  },
+  "dataconnect": {
+    "source": "dataconnect"
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "runtime": "python312",
+      "ignore": [
+        "venv",
+        "venv/**",
+        "__pycache__",
+        "__pycache__/**",
+        "*.pyc",
+        "*.pyo",
+        ".git",
+        ".gitignore"
+      ]
+    }
+  ]
+}

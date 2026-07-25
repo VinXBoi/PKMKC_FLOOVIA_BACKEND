@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE/Editor folders
+.vscode/
+.idea/
+
+# File sensitif
+.env
+
+# Tambahan untuk optimasi
+.git/
+.github/
+Dockerfile
+.dockerignore
+README.md
+
+# File-file testing yang tidak perlu di produksi
+test_local.py

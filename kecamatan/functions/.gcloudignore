@@ -1,0 +1,14 @@
+.gcloudignore
+.git
+.gitignore
+__pycache__/
+venv/
+venv
+env/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.firebase/
+firebase-debug.log
